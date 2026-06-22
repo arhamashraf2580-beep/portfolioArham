@@ -1,0 +1,360 @@
+/* ==========================================
+   RESPONSIVE DESIGN
+   ARHAM QURESHI PORTFOLIO
+========================================== */
+
+/* ==========================
+   LARGE LAPTOPS
+========================== */
+
+@media (max-width: 1200px){
+
+    .hero-content h1{
+        font-size:3.5rem;
+    }
+
+    .hero-image img{
+        width:380px;
+        height:480px;
+    }
+
+}
+
+/* ==========================
+   TABLETS
+========================== */
+
+@media (max-width: 992px){
+
+    header{
+        padding:15px 5%;
+    }
+
+    .hero{
+        flex-direction:column-reverse;
+        text-align:center;
+        padding:120px 5% 80px;
+    }
+
+    .hero-content{
+        width:100%;
+    }
+
+    .hero-content p{
+        max-width:100%;
+    }
+
+    .hero-buttons{
+        justify-content:center;
+        flex-wrap:wrap;
+    }
+
+    .social-icons{
+        justify-content:center;
+    }
+
+    .hero-image img{
+        width:320px;
+        height:420px;
+    }
+
+    .about-container{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .about-image img{
+        width:320px;
+    }
+
+    .stats{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    nav ul{
+        gap:18px;
+    }
+
+    .section-title h2{
+        font-size:2.5rem;
+    }
+}
+
+/* ==========================
+   MOBILE NAVIGATION
+========================== */
+
+@media (max-width: 768px){
+
+    header{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:12px;
+    }
+
+    nav ul li a{
+        font-size:14px;
+    }
+
+    .hero-content h1{
+        font-size:2.8rem;
+    }
+
+    .hero-content h2{
+        font-size:1.3rem;
+    }
+
+    .hero-content p{
+        font-size:15px;
+        line-height:1.8;
+    }
+
+    .hero-image img{
+        width:280px;
+        height:360px;
+    }
+
+    .stats{
+        grid-template-columns:1fr;
+    }
+
+    .services-grid{
+        grid-template-columns:1fr;
+    }
+
+    .skills-grid{
+        grid-template-columns:1fr;
+    }
+
+    .portfolio-grid{
+        grid-template-columns:1fr;
+    }
+
+    .section-title h2{
+        font-size:2.2rem;
+    }
+
+    .timeline-item{
+        padding:20px;
+    }
+
+    form{
+        width:100%;
+    }
+
+    input,
+    textarea{
+        width:100%;
+    }
+
+}
+
+/* ==========================
+   SMALL MOBILE DEVICES
+========================== */
+
+@media (max-width: 576px){
+
+    .hero{
+        padding-top:160px;
+    }
+
+    .hero-content h1{
+        font-size:2.2rem;
+    }
+
+    .hero-content h2{
+        font-size:1.1rem;
+    }
+
+    .hero-content h4{
+        font-size:0.9rem;
+    }
+
+    .hero-content p{
+        font-size:14px;
+    }
+
+    .hero-image img{
+        width:240px;
+        height:300px;
+    }
+
+    .btn-primary,
+    .btn-secondary{
+        width:100%;
+        text-align:center;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+        width:100%;
+    }
+
+    .social-icons{
+        flex-wrap:wrap;
+    }
+
+    .social-icons a{
+        width:45px;
+        height:45px;
+    }
+
+    .section-title h2{
+        font-size:1.9rem;
+    }
+
+    .stat-box h2{
+        font-size:2.2rem;
+    }
+
+    .service-card{
+        padding:25px;
+    }
+
+    .skill-card{
+        padding:20px;
+    }
+
+    .portfolio-item img{
+        height:250px;
+    }
+
+    footer{
+        padding:25px 15px;
+    }
+
+    .whatsapp-btn{
+        width:55px;
+        height:55px;
+        font-size:24px;
+    }
+
+    .theme-toggle{
+        width:50px;
+        height:50px;
+        font-size:18px;
+        top:90px;
+    }
+
+}
+
+/* ==========================
+   EXTRA SMALL DEVICES
+========================== */
+
+@media (max-width: 400px){
+
+    .hero-content h1{
+        font-size:1.9rem;
+    }
+
+    .hero-image img{
+        width:210px;
+        height:270px;
+    }
+
+    .logo{
+        font-size:1.6rem;
+    }
+
+    nav ul li a{
+        font-size:13px;
+    }
+
+    .section-title h2{
+        font-size:1.7rem;
+    }
+
+}
+
+/* ==========================
+   LIGHT MODE SUPPORT
+========================== */
+
+body.light-mode{
+    background:#f7f7f7;
+    color:#111;
+}
+
+body.light-mode header{
+    background:rgba(255,255,255,.95);
+}
+
+body.light-mode .skill-card,
+body.light-mode .service-card,
+body.light-mode .timeline-item,
+body.light-mode .stat-box{
+    background:#ffffff;
+    color:#111;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+body.light-mode .about-content p,
+body.light-mode .hero-content p{
+    color:#444;
+}
+
+body.light-mode footer{
+    background:#ececec;
+    color:#111;
+}
+
+/* ==========================
+   BACK TO TOP BUTTON
+========================== */
+
+.back-to-top{
+    position:fixed;
+    bottom:100px;
+    right:25px;
+    width:55px;
+    height:55px;
+    background:#d4af37;
+    color:#000;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
+    opacity:0;
+    visibility:hidden;
+    transition:0.4s ease;
+    z-index:999;
+}
+
+.back-to-top.show{
+    opacity:1;
+    visibility:visible;
+}
+
+.back-to-top:hover{
+    transform:translateY(-5px);
+}
+
+/* ==========================
+   IMAGE PREVIEW
+========================== */
+
+.image-preview{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.95);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:99999;
+    cursor:pointer;
+}
+
+.image-preview img{
+    max-width:90%;
+    max-height:90%;
+    border-radius:15px;
+    border:3px solid #d4af37;
+}

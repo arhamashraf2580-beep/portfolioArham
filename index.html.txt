@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Arham Qureshi | E-Commerce & Digital Marketing Specialist</title>
+
+<meta name="description" content="Arham Qureshi - E-Commerce & Digital Marketing Specialist, Amazon Listing Optimization Expert, Shopify Manager, Graphic Designer & AI Content Creator.">
+
+<meta name="keywords" content="Arham Qureshi, Amazon Specialist, Shopify Expert, Digital Marketing, Graphic Design, AI Content Creator">
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+</head>
+
+<body>
+
+<!-- LOADER -->
+
+<div id="loader">
+    <div class="loader-text">ARHAM QURESHI</div>
+</div>
+
+<!-- DARK MODE -->
+
+<div class="theme-toggle">
+    <i class="fas fa-moon"></i>
+</div>
+
+<!-- HEADER -->
+
+<header>
+
+<div class="logo">
+    AQ.
+</div>
+
+<nav>
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#portfolio">Portfolio</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<!-- HERO SECTION -->
+
+<section id="home" class="hero">
+
+<div class="hero-content">
+
+<h4>Hello, I'm</h4>
+
+<h1>
+ARHAM <span>QURESHI</span>
+</h1>
+
+<h2>
+
+<span id="typing"></span>
+
+</h2>
+
+<p>
+
+Results-driven E-Commerce & Digital Marketing Specialist with 3+ years of experience in Amazon listing optimization, Shopify management, graphic design, AI-powered content creation, and digital operations.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="#contact" class="btn-primary">
+Hire Me
+</a>
+
+<a href="assets/resume/Arham-Qureshi-CV.pdf" class="btn-secondary" download>
+Download CV
+</a>
+
+</div>
+
+<div class="social-icons">
+
+<a href="#">
+<i class="fab fa-linkedin"></i>
+</a>
+
+<a href="#">
+<i class="fab fa-instagram"></i>
+</a>
+
+<a href="#">
+<i class="fab fa-facebook"></i>
+</a>
+
+<a href="#">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<img src="assets/images/profile.jpg" alt="Arham Qureshi">
+
+</div>
+
+</section>
+
+<!-- STATS -->
+
+<section class="stats">
+
+<div class="stat-box">
+<h2>3+</h2>
+<p>Years Experience</p>
+</div>
+
+<div class="stat-box">
+<h2>50+</h2>
+<p>Creative Designs</p>
+</div>
+
+<div class="stat-box">
+<h2>20+</h2>
+<p>AI Projects</p>
+</div>
+
+<div class="stat-box">
+<h2>100%</h2>
+<p>Client Focused</p>
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<div class="section-title">
+
+<h2>About Me</h2>
+
+</div>
+
+<div class="about-container">
+
+<div class="about-image">
+
+<img src="assets/images/profile.jpg" alt="About Arham">
+
+</div>
+
+<div class="about-content">
+
+<p>
+
+Hi, I'm Arham Qureshi, an ambitious E-Commerce & Digital Marketing Specialist with hands-on experience in Amazon marketplace management, Shopify store operations, content creation, graphic design, and AI-powered marketing solutions.
+
+</p>
+
+<p>
+
+My expertise includes Amazon Listing Optimization, Shopify Store Management, Graphic Design, Video Editing, SEO Fundamentals, and leveraging AI tools to improve productivity and business growth.
+
+</p>
+
+<p>
+
+Currently pursuing a Bachelor of Business Administration (BBA), I continuously explore new technologies, digital trends, and AI innovations.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<div class="section-title">
+<h2>Skills</h2>
+</div>
+
+<div class="skills-grid">
+
+<div class="skill-card">Amazon Listing Optimization</div>
+
+<div class="skill-card">Amazon FBA & FBM</div>
+
+<div class="skill-card">Shopify Store Management</div>
+
+<div class="skill-card">Digital Marketing</div>
+
+<div class="skill-card">SEO Fundamentals</div>
+
+<div class="skill-card">Graphic Design</div>
+
+<div class="skill-card">Video Editing</div>
+
+<div class="skill-card">AI Content Creation</div>
+
+<div class="skill-card">Canva</div>
+
+<div class="skill-card">Photoshop</div>
+
+<div class="skill-card">CapCut</div>
+
+<div class="skill-card">ChatGPT</div>
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section id="services">
+
+<div class="section-title">
+<h2>Services</h2>
+</div>
+
+<div class="services-grid">
+
+<div class="service-card">
+
+<i class="fas fa-chart-line"></i>
+
+<h3>Amazon Listing Optimization</h3>
+
+<p>
+SEO optimized product listings for higher visibility and sales.
+</p>
+
+</div>
+
+<div class="service-card">
+
+<i class="fas fa-store"></i>
+
+<h3>Shopify Store Management</h3>
+
+<p>
+Store setup, customization, product uploads and optimization.
+</p>
+
+</div>
+
+<div class="service-card">
+
+<i class="fas fa-palette"></i>
+
+<h3>Thumbnail Design</h3>
+
+<p>
+High CTR YouTube thumbnails and social media creatives.
+</p>
+
+</div>
+
+<div class="service-card">
+
+<i class="fas fa-video"></i>
+
+<h3>Video Editing</h3>
+
+<p>
+Professional Shorts, Reels and promotional video editing.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PORTFOLIO -->
+
+<section id="portfolio">
+
+<div class="section-title">
+<h2>Portfolio</h2>
+</div>
+
+<div class="portfolio-grid">
+
+<div class="portfolio-item">
+
+<img src="assets/images/project1.jpg">
+
+<div class="portfolio-overlay">
+
+<h3>Islamic Thumbnail Design</h3>
+
+</div>
+
+</div>
+
+<div class="portfolio-item">
+
+<img src="assets/images/project2.jpg">
+
+<div class="portfolio-overlay">
+
+<h3>Umar Farooq RA Campaign</h3>
+
+</div>
+
+</div>
+
+<div class="portfolio-item">
+
+<img src="assets/images/project3.jpg">
+
+<div class="portfolio-overlay">
+
+<h3>Knowledge Changes Everything</h3>
+
+</div>
+
+</div>
+
+<div class="portfolio-item">
+
+<img src="assets/images/project4.jpg">
+
+<div class="portfolio-overlay">
+
+<h3>Toofan-E-Nuh Artwork</h3>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- EXPERIENCE -->
+
+<section id="experience">
+
+<div class="section-title">
+
+<h2>Experience</h2>
+
+</div>
+
+<div class="timeline">
+
+<div class="timeline-item">
+
+<h3>Pakiza Shopper</h3>
+
+<h4>Computer & Digital Operations Executive</h4>
+
+<p>
+
+Managed customer communications, digital operations, product coordination and AI-powered workflow enhancements.
+
+</p>
+
+</div>
+
+<div class="timeline-item">
+
+<h3>Sumite App Solution</h3>
+
+<h4>E-Commerce & Digital Content Executive</h4>
+
+<p>
+
+Managed product listings, content creation, graphic design and AI-based digital workflows.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<div class="section-title">
+
+<h2>Contact Me</h2>
+
+</div>
+
+<form>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea placeholder="Your Message"></textarea>
+
+<button type="submit">
+
+Send Message
+
+</button>
+
+</form>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<h3>Arham Qureshi</h3>
+
+<p>
+
+E-Commerce & Digital Marketing Specialist
+
+</p>
+
+<p>
+
+Agra, Uttar Pradesh, India
+
+</p>
+
+</footer>
+
+<!-- WHATSAPP -->
+
+<a href="https://wa.me/917056391238" class="whatsapp-btn">
+
+<i class="fab fa-whatsapp"></i>
+
+</a>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>
